@@ -1,0 +1,15 @@
+[project]
+name = "deep-learning"
+version = "0.1.0"
+description = "Parallel Deep Learning Framework Curriculum"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch",
+    "tensorflow",
+    "tinygrad",
+    "pytest",
+    "mypy"
+]
+
